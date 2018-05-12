@@ -38,6 +38,10 @@ Kdepak, po skončení vysoké školy (1986) rovnou do náruče vojny :-). Ale m�
 
 [[/gfx/mz821.jpg|mz821]]
 
+Po návratu z vojny jsem byl zaměstnán v Tesle Rožnov jako technik počítačů Robotron. Nepřitahovaly mě ale velké sálové počítače, specializoval jsem se na periferní zařízení založená na 8-bitových procesorech U880D. Opět zvítězila touha po poznání a tak jsem znal mnoho zařízení nejen po hardwarové stránce, ale i po stránce vnitřního software. Jednalo se např. o tiskárny K6314, o terminály UBT a BDT. Mezi nimi i mikropočítače K5120 s operačními systémy SIOS (interpreter vnitřního binárního kódu) a SCPX (varianta systému CP/M).
+
+[[/gfx/k6314.jpg|k6314]]
+
 ### A další sešity byly popsány... :-)
 
 Ano, mnoho nových sešitů se plnilo výpisem disassemblovaných programů. Nejzajímavější pro mě byl právě systém SCPX. Vytvořil jsem si na pomoc i program pro zpětný překlad kódu. Nebyl však jen prostým disassemblerem. Bylo možné určovat, která část kódu jsou data a která program a jak se má která část překládat. K tomu sloužila i funkce automatického trasování, kdy program projel překládaný kód a snažil se uhádnout, kterými všemi místy program může procházet. Navíc vytvořil návěští skoků a datových míst. Poté následovala ruční analýza kódu s podporou programu, kdy bylo možné ještě upřesňovat způsob překladu. Při vepsání komentáře program zobrazoval komentář i u všech referencí na dané místo.
