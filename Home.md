@@ -10,9 +10,11 @@ Hra je FREEWARE.
 
 ## Miroslav Němeček    
 
+### Články, rozhovory
+
 [[Interview]] s Miroslavem Němečkem.
 
-### Návody
+### Texty Miroslava Němečka
 
 1. Základy práce s PC: [[Man_ZAKLADPC]]
 1. DOS: [[Man_DOS_UVOD]], [[Man_DOS1]], [[Man_DOS2]], [[Man_DOS1MIN]] 
